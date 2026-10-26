@@ -1,0 +1,87 @@
+/*1. CSS VARIABLES */
+:root {
+    --primary0color: #008080;
+    --primary-dark: #005a5a;
+    --accent-color: #ff9800;
+    --white: #ffffff;
+    --text-muted: #666666;
+    --border-color: #e0e0e0;
+    --shadow-soft: 0 4px 12 px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.15);
+    --transition-fast: all 0.3s ease;
+    --secondary-color: #1a252c;
+    --bg-light: #f4f7f6;
+}
+
+/*2. CSS RESET & GLOBAL STYLES */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--secondary-color) #1a252c;
+    background-color: #f4f7f6;
+}
+
+/*3. LAYOUT CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/*4. HEADER & NAVIGASI */
+header {
+    background-color: var(--primary0color);
+    color: var(--white)
+    padding; 25px 0;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+header_h1 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+header p{
+    font-size: 0.95rem;
+    opacity: 0.9;
+    margin-bottom: 15px;
+}
+
+nav{
+    margin-top: 10px;
+    font-size: 0.95rem;
+}
+
+nav a{
+    color: var(--white);
+    text-decoration: none;
+    padding: 6px 14px;
+    margin: 0 2px;
+    border-radius: 4px;
+    transition: var(--transition-fast)
+}
+
+nav a:hover, nav a:active{
+    background-color: rgba(255, 255, 255, 0.25);
+    font-weight: bold;
+}
+
+/*5. MAIN CONTENT */
+.main {
+    padding: 48px 0;
+}
+
+.section {
+    margin-bottom: 50px;
+}
+.section-title {
+    text-align: ;
+}

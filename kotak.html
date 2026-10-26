@@ -4,17 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kotak & Pemesan - Poliban Digicraft Studio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <!--Bagian Kepala Halaman (Header & Navigasi)   -->
     <header>
-        <h1>Poliban Digicraft Studio</h1>
-        <p>Solusi Transformasi Bisnis Digital Anda Di Banjarmasin</p>
-        <nav>
-            <a href="biodata.html">Tentang Founder</a>  |
-            <a href="produk.html">Katalog Jasa & Paket Harga</a>  |
-            <a href="kotak.html"><b>Kontak & Pemasaran</b></a>
-        </nav>
+        <div class="container">
+            <h1>Poliban Digicraft Studio</h1>
+            <p>Solusi Transformasi Bisnis Digital Anda di Banjarmasin</p>
+
+<nav>
+    <a href="biodata.html">Tentang Founder</a>  |
+    <a href="link.html">Katalog Jasa & Paket Harga</a>  |
+    <a href="kotak.html"><b>Kontak & Pemasaran</b></a>
+</nav>
+
+    <!--Bagian Kepala Halaman (Header & Navigasi)   -->
     </header>
     <main> 
         <h2>Formulir Pemesanan Jasa & Layanan Pelanggan</h2>
@@ -31,7 +36,7 @@
                 <br><br>
 
                 <label for="email_pemesan">Alamat Email Aktif</label><br>
-                <input type="email" name="email_pemesan" id="email_pemesan" placeholder="nama@domain.com" sze="40" required>
+                <input type="email" name="email_pemesan" id="email_pemesan" placeholder="nama@domain.com" size="40" required>
                 <br><br>
 
                 <label for="no_whatsapp"Nomor WhatsApp / HP :</label><br>
@@ -43,6 +48,7 @@
                 <label for="kategori_personal">Peronganan / UMKM</label> &nbsp;&nbsp;&nbsp;&nbsp;
                 <input type="radio" name="tipe_klien" id="kategori_korporat" value="Korporat">
                 <label for="kategori_korporat">Perusahaan / Instansi Pemerintah</label>
+            </fieldset>
 
             <fieldset>
                 <legend><b>2. Rincian Pemesanan Jasa Digital</b></legend>
@@ -72,8 +78,8 @@
                 <label for="detail_pesan">Deskripsi / Catatan Khusus Proyek</label><br>
                 <textarea name="detail_pesan" id="detail_pesan" rows="6" cols="50" placeholder="Tuliskan gambar yang singkat mengenai proyek yang anda inginkan..."></textarea>
                 <br><br>
-
             </fieldset>
+            
              <br>
              <button>type=<submit><b>Kirim Pemesanan Sekarang</b></button>&nbsp;
                 <button> type="reset">Bersihkan Formulir</button>
