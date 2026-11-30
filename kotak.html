@@ -13,90 +13,148 @@
             <h1>Poliban Digicraft Studio</h1>
             <p>Solusi Transformasi Bisnis Digital Anda di Banjarmasin</p>
 
-<nav>
-    <a href="biodata.html">Tentang Founder</a>  |
-    <a href="link.html">Katalog Jasa & Paket Harga</a>  |
-    <a href="kotak.html"><b>Kontak & Pemasaran</b></a>
-</nav>
+            <nav>
+                <a href="biodata.html">Tentang Founder</a>  |
+                <a href="link.html">Katalog Jasa & Paket Harga</a>  |
+                <a href="kotak.html"><b>Kontak & Pemasaran</b></a>
+            </nav>    
+        </div>
 
     <!--Bagian Kepala Halaman (Header & Navigasi)   -->
     </header>
-    <main> 
-        <h2>Formulir Pemesanan Jasa & Layanan Pelanggan</h2>
-        <p>Silahkan isi formulir di bawah ini untuk mengajukan pemesanan paket jasa atau berkonsultasi dengan tim ahli kami</p>
+    <main class="container">
+        <section class="section">
+        <h2 class="section-title">Formulir Pemesanan Jasa & Layanan Pelanggan</h2>
+        <p class="section-subtitle">Silahkan isi formulir di bawah ini untuk mengajukan pemesanan paket jasa atau berkonsultasi dengan tim ahli kami</p>
 
-        <form action="#" method="post">
+        <div class="contact-wrapper">
+            <div class="contact-form-card">
+                <form action="#" method="post">
+
             <!-- Grup 1: Data Diri Pelannggan-->
-             <fieldset>
-                <legend><b>1. Informasi Identitas Pemesan</b></legend>
-                <br>
-                <label for="nama_lengkap">Nama Lengkap / Instansi</label><br>
-                <input type="text" name="nama_lengkap" id="nama_lengkap"
-                placeholder= "contoh: Herny Moza Rahmawati" size="40" required>
-                <br><br>
+        <fieldset class="form-fieldset">
+                <legend>1. Informasi Identitas Pemesan</legend>
+                <div class="form-group">
+                    <label for="nama_lengkap">Nama Lengkap / Instansi: <span
+                        class="required">*</span></label><br>
+                    <input type="text" name="nama_lengkap" id="nama_lengkap"
+                    placeholder= "contoh: Herny Moza Rahmawati" size="40" required>
+                </div>
 
-                <label for="email_pemesan">Alamat Email Aktif</label><br>
-                <input type="email" name="email_pemesan" id="email_pemesan" placeholder="nama@domain.com" size="40" required>
-                <br><br>
+                <div class="form-group">
+                    <label for="email_pemesan">Alamat Email Aktif: <span class="required">*</span></label>
+                    <input type="email" name="email_pemesan" id="email_pemesan" placeholder="nama@domain.com" size="40" required>
+                </div>
 
-                <label for="no_whatsapp">Nomor WhatsApp / HP :</label><br>
-                <input type="tel" id="no_whatsapp" name="no_whatsapp" placeholder="0895xxx-xxxx-" required>
-                <br><br>    
+                <div class="form-group">
+                    <label for="no_whatsapp">Nomor WhatsApp / HP :<span class="required">*</span></label>
+                    <input type="tel" id="no_whatsapp" name="no_whatsapp" placeholder="0895xxx-xxxx-" required>
+                </div>
 
-                <label>Tipe Kategori Klien:</label><br>
-                <input type="radio" id="kategori_personal" name="tipe_klien" value="Personal" checked>
-                <label for="kategori_personal">Peronganan / UMKM</label> &nbsp;&nbsp;&nbsp;&nbsp;
-                <input type="radio" name="tipe_klien" id="kategori_korporat" value="Korporat">
-                <label for="kategori_korporat">Perusahaan / Instansi Pemerintah</label>
-            </fieldset>
+                <div class="form-group">
+                    <label>Tipe Kategori Klien:</label><br>
+                    <div class="radio-group">
+                        <label class="inline-label">
+                            <input type="radio" id="kategori_personal" name="tipe_klien" value="Personal" checked> Perorangan / UMKM
+                        </label>
+                        <label class="inline-lebel">
+                            <input type="radio" name="tipe_klien" id="kategori_korporat" value="Korporat"> Perusahaan / Instansi Pemerintah
+                        </label>
+             </div>
+        </div>
+        </fieldset>
+            <br>
 
-            <fieldset>
-                <legend><b>2. Rincian Pemesanan Jasa Digital</b></legend>
-                <label for="layanan">Pilih Paket Jasa:</label><br>
-                <select name="layanan" id="layanan" required>
-                    <option value="">-- Pilih Paket --</option>
-                    <option value="Silver">Paket Silver Branding (Rp. 1.500.000)</option>
-                    <option value="Gold">Paket Gold Web Development (Rp. 3.000.000)</option>
-                    <option value="Platinum">Paket Platinum Full Digital Transformation (Rp. 5.000.000)</option>
-                    <option value="Custom">Konsultasi Custom Project</option>    
+
+          <fieldset class="form-fieldset">
+                <legend>2. Rincian Pemesanan Jasa Digital</legend>
+                <div class="form-group">
+                    <label for="pilih paket">Pilih Paket Layanan (Lihat Katalog)</label><br>
+                    <select name="layanan" id="layanan" required>
+                        <option value="">-- Pilih Paket Jasa --</option>
+                        <option value="Silver">Paket Silver Branding (Rp. 1.500.000)</option>
+                        <option value="Gold">Paket Gold Web Development (Rp. 3.000.000)</option>
+                        <option value="Platinum">Paket Platinum Full Digital Transformation (Rp. 5.000.000)</option>
+                        <option value="Custom">Konsultasi Custom Project</option>    
                 </select>
-                <br><br>
+                </div>
 
-                <label>Layanan Tambahan (Add-Ons):</label><br>
-                <label type="checkbox" name="addons[]" Id="addon_seo" valUE="SEO Optimization">
-                <label for="addon_seo"> Optimisasi SEO On-Page (+ Rp. 500.000)</label>
-                </label><br>
-                <input type="checkbox" name="addons[]" id="addon_express" value="Express Delivary">
-                <label for="addon_express">Pengerjaan Kilat 3 Hari (+ Rp. 750.000)</label><br>
-                <input type="checkbox" name="addons[]" id="addon_content" value="Content Writing">
-                <label for="addon_content">Penulisan Konten artikel & Copywriting (Rp. 400.000)</label><br>
+                <div class="form-group">
+                    <label>Layanan Tambahan (Add-Ons):</label><br>
+                    <div class="checkbox-group">
+
+                        <label class="checkbox-item">
+                        </label>
+                    </div>
+                </div>
+                <label for="addon_seo"></label>(= Rp 500.000):</label><br>
+                <input type="checkbox" id="addon_seo" name="addons[]" value="SEO Optimization">Optimasi SEO On-Page
+                <label class="checkbox-item" <input type="checkbox" id="addon_content" name="addons[]" value="content writing">
+                    <input type="checkbox" id="addom_express" name="addons[]" value="Express Delivery">Pengerjaan Kilat 3 Hari (+ Rp. 750.000) 
+                    <label for="addon_express"> </label><br>Pengerjaan Kilat 3 Hari (+ Rp. 750.000)
+                    <label for="addon_content"> </label><br> Konten Artikel & Copywriting (+ Rp. 400.000)
                 
+                <div class="form-group">
+                    <label class="checkbox-item">
+                    <input type="checkbox" name="addons[]" id="addon_content" value="Content Writing">Penulisan Konten artikel & Copywriting (Rp. 400.000)
+                </label>
+                </div>
+
+                <div class="form-group">
                 <label for="target_selesai">Estimasi Target Selesai:</label><br>
                 <input type="date" id="target_selesai" name="target_selesai"><br><br>
+                </div>
 
+                <div class="form-group">
+                    <label for="detail_pesan">Deskripsi / Catatan Khusus Proyek</label><br>
+                    <textarea name="detail_pesan" id="detail_pesan" rows="6" cols="50" placeholder="Tuliskan gambar yang singkat mengenai proyek yang anda inginkan..."></textarea>
+                </div>
                 
-                <label for="detail_pesan">Deskripsi / Catatan Khusus Proyek</label><br>
-                <textarea name="detail_pesan" id="detail_pesan" rows="6" cols="50" placeholder="Tuliskan gambar yang singkat mengenai proyek yang anda inginkan..."></textarea>
-                <br><br>
             </fieldset>
-            <button type="submit"><b>Kirim Pemesanan Sekarang</b></button>&nbsp;
+            <div class="form action">
+            <button type="submit"><b>Kirim Pemesanan Sekarang</b></button>
             <button type="reset">Bersihkan Formulir</button>
         </form>
+        </div>
+
+
 
         <!-- Bagian Informasi Alamat dan Peta Studio -->
         <p>
             <hr>
             <h3>Kantor & Studio Operasional</h3>
-            <p><b>Poliban Digicraft Studio Banjarmasin</b></br>
+            <p class="info">Kunjungi studio kami atau hubungi tim customer support resmi</p>
+
+            <div class="info-item">
+               <p><b>Poliban Digicraft Studio Banjarmasin</b></br>
                 Gedung Laboraturium Bisnis Digital, Kampus Politeknik Negeri Banjarmasin <br>
                 Jl. Brigjen H. Basry, Kayu Tangi, Banjarmasin, Kalimantan Selatan <br>
-                Email: <i>info@Digicraftstudio.poliban.ac.id</i> | WhatsApp : <i>0853-4849-7972</i>
             </p>    
-            <h4>Lokasi Studio di Google Maps:</h4>
+        </div>
+
+        <div class="info-item">
+            <strong> Email Resmi</strong>
+            <p>info@Digicraftstudio.poliban.ac.id</p>
+        </div>
+
+        <div class="info-item">
+            <strong> WhatsApp CS</strong>
+            <p>0853-4849-7972</p>
+        </div>
+
+        <div class="info-item">
+            <strong>Lokasi Studio di Google Maps:</strong>
+            <div class="map-container">
             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2547435.659433168!2d111.64777619102331!3d-3.0973680008412168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2de423a80d47ba6b%3A0x8f5abfaddfe5a2d7!2sPoliteknik%20Negeri%20Banjarmasin!5e0!3m2!1sid!2sid!4v1789959538025!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-
-
+            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </aside>
+        </div>
         </section>
     </main>
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Poliban Digicraft Studio - Hak Cipta Dilindungi.</p>
+        </div>
+    <footer>   
 </body>
 </html>
